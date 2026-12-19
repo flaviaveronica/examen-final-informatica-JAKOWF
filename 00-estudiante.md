@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
-- **Fecha:**
+- **Apellido y nombre:**JAKOW FLAVIA VERONICA
+- **Tecnicatura:** HIGIENE Y SGGURIDAD
+- **Cohorte / turno:**2026 INTENSIVO
+- **Fecha:**19/12/2026
