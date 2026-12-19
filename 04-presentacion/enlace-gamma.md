@@ -8,4 +8,4 @@
 3. Hallazgo principal 1 (según tu consigna)
 4. Hallazgo principal 2, con gráfico (según tu consigna)
 5. Recomendación final
-[[GAMA](https://gamma.app/docs/Tecnicatura-en-Seguridad-e-Higiene-Laboral-paogg3px3u5orae)]
+[[GAMMA](https://gamma.app/docs/Tecnicatura-en-Seguridad-e-Higiene-Laboral-paogg3px3u5orae)]
