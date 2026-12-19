@@ -2,7 +2,7 @@
 
 **Enlace compartido del hilo de Perplexity:**
 
----
+---[[PERPLEXITY](https://www.perplexity.ai/session/3e8dbbf3-7f1a-409b-9424-e512d6dd7729)]
 
 ## Búsqueda 1
 - **Pregunta que hice:**Qué riesgos hay en las actividades y en el trabajo del albergue, y cómo se previenen?
