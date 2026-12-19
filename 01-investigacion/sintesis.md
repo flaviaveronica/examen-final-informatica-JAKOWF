@@ -1,6 +1,6 @@
 # Síntesis (NotebookLM)
 
-**Pregunta de tu consigna:** ¿Qué riesgos hay en las actividades y en el trabajo del albergue, y cómo se previenen?
+**Pregunta de tu consigna:** ¿Qué riesgos hay en las actividades y en el trabajo del albergue, y cómo se previenen? 
 
 ## Qué tenés que hacer
 1. Pedile a NotebookLM que arme una **síntesis** orientada a esa pregunta, a partir de las fuentes de tu cuaderno.
